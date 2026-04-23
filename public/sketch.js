@@ -3,7 +3,8 @@ var socket;
 function setup() {
     createCanvas(600, 400);
     background(51);
-    socket = io.connect("http://localhost:3001");   
+    // socket = io.connect("http://localhost:3001");   
+    socket = io();
     socket.on("mouse", newDrawing);
 }
 
